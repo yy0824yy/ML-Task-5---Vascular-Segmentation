@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch Checkpoints (Large files)
+*.pth
+*.pt
+*.ckpt
+
+# Project Specific Data & Outputs
+segmentation/train/
+segmentation/test/
+segmentation/image/
+segmentation/train_pseudo/
+segmentation/submission.csv
+task5/baseline/pred_images/
+task5/baseline/checkpoints*/
+
+# System files
+.DS_Store
+
+# Exclude report and visualization files
+*.tex
+*.pdf
+vis_*.png
+vis_*.jpg
+generate_vis.py
+check_density.py
+analyze_submission.py
+
+# Exclude prediction scripts (keep training scripts)
+task5/baseline/predict_*.py
+segmentation/segmentation_to_csv.py
